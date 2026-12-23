@@ -26,7 +26,7 @@ Total size on disk: **9,680 bytes** (~2,550 tokens if all 6 were ever read at on
 
 ```powershell
 # 1. Clone this repository (if your git has a broken local proxy, see fallback below)
-git clone <YOUR_REPO_URL> "$env:USERPROFILE\.gemini\antigravity\scratch\antigravity-pstack-skills"
+git clone https://github.com/ykmomo/antigravity-pstack-skills.git "$env:USERPROFILE\.gemini\antigravity\scratch\antigravity-pstack-skills"
 
 # 2. Install into %USERPROFILE%\.gemini\config\skills\ and run automated verification
 Set-Location "$env:USERPROFILE\.gemini\antigravity\scratch\antigravity-pstack-skills"
@@ -36,7 +36,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 If `git clone` fails because of a stale local git proxy, bypass proxy for the clone:
 
 ```powershell
-git -c http.proxy= -c https.proxy= clone <YOUR_REPO_URL> "$env:USERPROFILE\.gemini\antigravity\scratch\antigravity-pstack-skills"
+git -c http.proxy= -c https.proxy= clone https://github.com/ykmomo/antigravity-pstack-skills.git "$env:USERPROFILE\.gemini\antigravity\scratch\antigravity-pstack-skills"
 ```
 
 ### Update across machines
@@ -59,10 +59,10 @@ powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
 
 ## Prompt for Antigravity on another Windows machine
 
-Replace `<YOUR_REPO_URL>` with your GitHub repository URL and send this to Antigravity on the target Windows PC:
+Replace `https://github.com/ykmomo/antigravity-pstack-skills.git` with your GitHub repository URL and send this to Antigravity on the target Windows PC:
 
 ```text
-请帮我在当前 Windows 电脑的 Antigravity 全局技能目录安装我的 6 个精简 pstack 技能，仓库地址：<YOUR_REPO_URL>
+请帮我在当前 Windows 电脑的 Antigravity 全局技能目录安装我的 6 个精简 pstack 技能，仓库地址：https://github.com/ykmomo/antigravity-pstack-skills.git
 
 执行要求：
 1. 动态解析当前用户路径（使用 $env:USERPROFILE，不要硬编码用户名）。
